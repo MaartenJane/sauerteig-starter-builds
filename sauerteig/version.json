@@ -1,0 +1,9 @@
+{
+    "build":  10,
+    "name":  "0.1.10",
+    "pck":  "spiel-10.pck",
+    "app_min":  2,
+    "app":  2,
+    "apk":  "https://github.com/MaartenJane/sauerteig-starter-builds/releases/download/app-2/Sauerteig.apk",
+    "zeit":  "2026-12-15T15:22:17"
+}
